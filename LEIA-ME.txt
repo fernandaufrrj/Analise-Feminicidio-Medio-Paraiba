@@ -1,0 +1,30 @@
+Notebook final da dissertação
+============================
+
+Extraia todo o ZIP e mantenha a pasta data ao lado do notebook.
+Use Python 3.13 (versão testada: 3.13.10). No terminal, entre na
+pasta extraída e execute:
+
+    python -m venv .venv
+
+Windows (PowerShell):
+
+    .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+    .\.venv\Scripts\python.exe -m jupyterlab notebook_tese_final.ipynb
+
+Linux/macOS:
+
+    .venv/bin/python -m pip install -r requirements.txt
+    .venv/bin/python -m jupyterlab notebook_tese_final.ipynb
+
+No JupyterLab, selecione o kernel Python 3 e execute todas as células
+em ordem. A instalação inicial normalmente requer internet; as análises
+e os mapas não requerem rede depois que as dependências forem instaladas.
+
+O PDF incluído é a referência para a numeração das figuras e tabelas.
+As malhas das Figuras 7 e 8 provêm do serviço de malhas municipais do
+IBGE, API v3: https://servicodados.ibge.gov.br/api/docs/malhas?versao=3
+
+Os gráficos e a planilha são gerados na pasta extraída e podem ser
+sobrescritos a cada execução. As figuras incorporadas ao notebook
+podem ser visualizadas sem reexecutar as células.
